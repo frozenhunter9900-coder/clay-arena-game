@@ -1,7 +1,7 @@
 THE SHOP HALL: RULES AND CODE (2-GAME-CODE, new version, replaces every earlier one)
 
-Read JOB-BUILD-THE-SHOP-HALL.txt first. This file says how the hall has to behave and which names the parts call each other by. The first version of every part is in the .java files beside it.
-A name that is neither here nor in the source you were given doesn't exist: ask for it, don't invent it.
+Read JOB.txt first. This file says how the hall has to behave and which names the parts call each other by. The first version of every part is in the .java files beside it.
+A name that is neither here nor in src/main/java/com/clayarena/ doesn't exist: don't invent it. Go on without it and note it in hand-in/QUESTIONS.txt.
 
 
 === 0. THE HALL ===
