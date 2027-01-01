@@ -1,0 +1,20 @@
+name: Unpack
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "2d9aade12064fe5af93d686051d6dfd7e80b3eefe0c3a91a516409aa40728d02  clay-arena-game.zip" | sha256sum -c
+          mv clay-arena-game.zip /tmp/game.zip
+          unzip -q -o /tmp/game.zip -d .
+          git config core.autocrlf false
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -f
+          git update-index --chmod=+x gradlew
+          git commit -q -m "Clay Arena 0.13.89, the public source with the shop hall"
+          git push
