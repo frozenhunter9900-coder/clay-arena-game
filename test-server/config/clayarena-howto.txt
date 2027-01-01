@@ -1,0 +1,120 @@
+# The how to play TV: any TV that touches a COAL BLOCK shows these pages, one after another: how the game works and the commands.
+# News and the Discord are on the IRON BLOCK TVs: clayarena-ads.txt, next to this file.
+# Save this file and the TV changes within a few seconds. No restart needed.
+#
+# [HEADLINE]            starts a page
+# !command | words      a command and what it does
+# words                 a line of its own
+# Up to 6 lines a page, short ones read best. Lines that start with # are not shown.
+# A new command: add its line to a page with room, or start a new page.
+
+[HOW TO PLAY]
+Say anything in chat:
+YOUR SOLDIER WALKS IN
+Tap like: your hits get stronger
+Every hit uses some of your power
+Knocked out? Your power is gone
+
+[FIGHT COMMANDS]
+Type it, or send the emote!
+!attack 👊 | hit them
+!block 🛡️ | stop the next hit
+!dodge 💨 | get out of the way
+!heavy 💥 | slow and strong
+!light 🪶 | quick
+
+[PICK YOUR SIDE]
+First the move, then the side:
+👈 left  👉 right  👆 up  🔙 back
+!attack left | 👊👈
+!block right | 🛡️👉
+!dodge back | 💨🔙
+Block the right side to stop it!
+
+[COMBOS]
+Up to 5 moves in one message
+!attack left left right
+👊👈👈👉
+!attack left right up dodge block
+👊👈👉👆💨🛡️
+Type it or send the emotes
+
+[QUICK ATTACKS]
+Move and side in one emote:
+🤛 attack left
+🤜 attack right
+✊ attack up
+
+[BUILD UP POWER]
+!hold 🧘 | back off, tap up power
+!meditate or !focus | same as !hold
+!fight ⚔️ | back to fighting
+
+[MOVE YOUR SOLDIER]
+!run 🏃 | run for it
+!hide 🥷 | take cover
+!follow 👣 | go where the host looks
+!come 📍 | come over here
+!jump 🦘 | jump
+!sit 🪑 | sit down
+
+[GET GEAR]
+Gifts give your soldier gear
+Soldiers pick up fallen items
+!grab 🫳 | go get the items
+!give or 🎁 item | drop one item
+!give all or 🎁 all | drop everything
+
+[RED VS BLUE]
+Every knockout is a point
+Most points win the match
+Down? Back with the next wave
+!switch 🔄 | change your team
+!switch red 🔄🔴 | join red
+!switch blue 🔄🔵 | join blue
+
+[EXTRACTION]
+Get in, find gear, get out alive!
+!join 🚪 | run in through a gate
+Gear drops all over the field
+Walk over it: it's in your sack
+!extract 🚁 | run to the green gate
+
+[KEEP IT OR LOSE IT]
+Out the green gate: you keep it all
+Knocked out: your sack drops
+What you had before stays yours
+Your power is gone, like always
+!join 🚪 | go back in for more
+!fight ⚔️ | changed your mind? Stay in
+
+[MAGIC BLOCKING]
+Enchanted books go on your shield
+Each level: less magic damage
+Level 10 blocks all magic
+64 sticks make an Enchanted Stick
+
+[IN THE STANDS]
+!walk 🚶 | walk round, pick a new seat
+!stand 🧍 | stand up
+!sit 🪑 | sit down again
+Chat more: you sit closer
+
+[JUST FOR FUN]
+!dance 💃 | show off
+!clap 👏 | clap your hands
+!cheer 🙌 | cheer for somebody
+!wave 👋 | say hi
+!bread 🍞 | eat some bread
+
+[DANCES]
+!dance and a name, or the emote
+disco 🪩  robot 🤖  twist 🌪️
+kicks 🦵  rock 🎸  spin 🌀
+moonwalk 🌙  noodle 🍜
+party 🎊  flip 🤸
+
+[TAKE A BREAK]
+!afk or !lurk 🛌 | back row, not picked
+!sitout 🛋️ | stay in the stands
+!join 🚪 | come back in

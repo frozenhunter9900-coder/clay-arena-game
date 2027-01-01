@@ -1,0 +1,1684 @@
+{
+  "port": 4580,
+  "blockMobSpawns": true,
+  "fighterMaxHealth": 100.0,
+  "fighterScale": 0.18,
+  "fighterSpeed": 0.25,
+  "maxAudience": 1000,
+  "audienceNames": true,
+  "weapon": "minecraft:stick",
+  "armor": "",
+  "shields": false,
+  "weaponLadder": [
+    "minecraft:stick",
+    "minecraft:wooden_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "magistuarmory:iron_concavehalberd",
+    "minecraft:diamond_sword",
+    "magistuarmory:diamond_concavehalberd",
+    "minecraft:netherite_sword"
+  ],
+  "armorLadder": [
+    "minecraft:leather_chestplate",
+    "minecraft:golden_chestplate",
+    "minecraft:chainmail_chestplate",
+    "minecraft:iron_chestplate",
+    "minecraft:diamond_chestplate",
+    "minecraft:netherite_chestplate"
+  ],
+  "shieldItem": "minecraft:shield",
+  "gearPlainChance": 0.1,
+  "gearSetChance": 0.6,
+  "gearTiers": {
+    "fantasy_armor:thief": "leather",
+    "fantasy_armor:wandering_wizard": "leather",
+    "fantasy_armor:forgotten_trace": "leather",
+    "fantasy_armor:golden_horns": "gold",
+    "fantasy_armor:golden_execution": "gold",
+    "fantasy_armor:gilded_hunt": "gold",
+    "fantasy_armor:ronin": "chain",
+    "fantasy_armor:old_knight": "chain",
+    "fantasy_armor:fog_guard": "chain",
+    "fantasy_armor:chess_board_knight": "iron",
+    "fantasy_armor:hero": "iron",
+    "fantasy_armor:wind_worshipper": "iron",
+    "fantasy_armor:dead_gladiator": "iron",
+    "fantasy_armor:silver_knight": "iron",
+    "fantasy_armor:grave_sentinel": "iron",
+    "fantasy_armor:eclipse_soldier": "diamond",
+    "fantasy_armor:crucible_knight": "diamond",
+    "fantasy_armor:dark_cover": "diamond",
+    "fantasy_armor:evening_ghost": "diamond",
+    "fantasy_armor:lady_maria": "diamond",
+    "fantasy_armor:redeemer": "diamond",
+    "fantasy_armor:spark_of_dawn": "diamond",
+    "irons_spellbooks:pumpkin": "iron",
+    "irons_spellbooks:pyromancer": "iron",
+    "irons_spellbooks:cryomancer": "iron",
+    "irons_spellbooks:electromancer": "iron",
+    "irons_spellbooks:cultist": "iron"
+  },
+  "gearLeftOut": [
+    "irons_spellbooks:speed_boots"
+  ],
+  "sticksToCombine": 2,
+  "stickTiers": [
+    {
+      "item": "constructionstick:wooden_stick",
+      "damage": 2.0
+    },
+    {
+      "item": "constructionstick:copper_stick",
+      "damage": 4.0
+    },
+    {
+      "item": "constructionstick:iron_stick",
+      "damage": 6.0
+    },
+    {
+      "item": "constructionstick:diamond_stick",
+      "damage": 8.0
+    },
+    {
+      "item": "constructionstick:netherite_stick",
+      "damage": 10.0
+    }
+  ],
+  "sit": true,
+  "walkIn": true,
+  "walkSpeed": 1.0,
+  "walkStuckTicks": 300,
+  "walkMaxSeconds": 90,
+  "prepMaxSeconds": 40,
+  "entryMaxSeconds": 15,
+  "leaveAfterIdleMinutes": 30.0,
+  "sitDrop": 0.36,
+  "sitForward": 0.3,
+  "collectSpeed": 0.12,
+  "collectStuckTicks": 300,
+  "winnerCollectMaxSeconds": 45,
+  "bagMost": 300,
+  "stressViewers": 50,
+  "stressSeconds": 30,
+  "defaultAttackSpeed": 1.6,
+  "excludedMaterials": [],
+  "lightDamage": 8.0,
+  "heavyDamage": 16.0,
+  "strengthPerTap": 1.0,
+  "strengthCap": 0.0,
+  "lightWindupTicks": 10,
+  "heavyWindupTicks": 18,
+  "epicFight": true,
+  "epicPace": 0.4,
+  "epicFinisherChance": 0.35,
+  "epicDashChance": 0.12,
+  "epicDashRange": 2.4,
+  "epicDodgeSpeed": 0.15,
+  "epicLaunch": 0.2,
+  "lightActiveTicks": 2,
+  "heavyActiveTicks": 3,
+  "lightRecoveryTicks": 8,
+  "heavyRecoveryTicks": 14,
+  "lightBlockStunTicks": 2,
+  "heavyBlockStunTicks": 4,
+  "lightHitStunTicks": 8,
+  "heavyHitStunTicks": 12,
+  "headStun": 1.4,
+  "torsoStun": 1.0,
+  "legsStun": 0.75,
+  "armsStun": 0.4,
+  "stunDecay": 0.75,
+  "stunMemoryTicks": 30,
+  "aimHead": 0.12,
+  "aimTorso": 0.73,
+  "aimArms": 0.05,
+  "aimLegs": 0.1,
+  "aimTurn": 36.0,
+  "epicTurnSwing": 6.0,
+  "epicTurnLive": 2.0,
+  "epicDodgeLead": 5,
+  "epicDodgeQuick": 2.2,
+  "epicDodgeRead": 0.8,
+  "epicDrawAll": 12,
+  "epicDrawBlocks": 10.0,
+  "hitPose": 1.0,
+  "parryWindowTicks": 4,
+  "heavyChargeTicks": 8,
+  "blockChip": 0.5,
+  "shieldBlockBonus": 0.25,
+  "shieldFirstBlockChance": 0.95,
+  "outreachedBlockBonus": 0.3,
+  "parryStaggerTicks": 3,
+  "parryPunish": false,
+  "guardBreakWindupTicks": 5,
+  "guardBreakRange": 0.7,
+  "guardBreakStaggerTicks": 26,
+  "attackIntervalMinTicks": 6,
+  "attackIntervalMaxTicks": 22,
+  "heavyChance": 0.35,
+  "feintChance": 0.25,
+  "guardBreakChance": 0.08,
+  "parryChance": 0.3,
+  "blockChance": 0.42,
+  "blockMistakeChance": 0.15,
+  "stepOutChance": 0.75,
+  "stepOutTicks": 14,
+  "stepOutMargin": 0.2,
+  "giveGroundSpeed": 0.6,
+  "ownReachMargin": 0.08,
+  "casterRangeH": 12.0,
+  "casterRangeShare": 0.6,
+  "casterGapH": 3.0,
+  "casterHoldTicks": 60,
+  "fightLoot": true,
+  "knockLikes": 10.0,
+  "knockGrowth": 0.35,
+  "knockMax": 1.5,
+  "knockPushMin": 0.25,
+  "knockPushMax": 1.4,
+  "knockThrowFrom": 0.4,
+  "knockSmashFrom": 1.0,
+  "knockSmashDamage": 25.0,
+  "knockChainShare": 0.5,
+  "knockChainMin": 0.08,
+  "holdWords": [
+    "hold",
+    "meditate",
+    "focus"
+  ],
+  "holdEndWords": [
+    "fight"
+  ],
+  "holdSeconds": 60.0,
+  "holdCooldownSeconds": 5.0,
+  "holdMarginH": 2.5,
+  "holdRunSpeed": 1.6,
+  "holdGraceSeconds": 8.0,
+  "holdGraceEverySeconds": 30.0,
+  "blockWords": [
+    "block",
+    "guard",
+    "defend"
+  ],
+  "dodgeWords": [
+    "dodge",
+    "evade",
+    "roll"
+  ],
+  "attackWords": [
+    "attack",
+    "strike",
+    "charge"
+  ],
+  "stanceSeconds": 2.5,
+  "stanceMaxSeconds": 6.0,
+  "stanceRestSeconds": 3.0,
+  "hitWords": [
+    "hit",
+    "swing",
+    "slash",
+    "hitt"
+  ],
+  "attackTypos": [
+    "atack",
+    "attak",
+    "attck",
+    "attac",
+    "atak",
+    "atk",
+    "attk",
+    "atttack",
+    "attakc",
+    "attcak",
+    "heavyattack",
+    "lightattack"
+  ],
+  "blockTypos": [
+    "blok",
+    "blck",
+    "blcok",
+    "bloc",
+    "blokc",
+    "bock",
+    "blook",
+    "bllock",
+    "blocc"
+  ],
+  "dodgeTypos": [
+    "dodg",
+    "doge",
+    "dogde",
+    "dodje",
+    "doddge",
+    "dode",
+    "dodgee",
+    "ddoge",
+    "dosge"
+  ],
+  "lightWords": [
+    "light",
+    "lite",
+    "ligth",
+    "lght",
+    "lightt",
+    "lightattack",
+    "quick"
+  ],
+  "heavyWords": [
+    "heavy",
+    "hevy",
+    "heavey",
+    "haevy",
+    "heavvy",
+    "hvy",
+    "heav",
+    "heavyattack",
+    "strong"
+  ],
+  "leftWords": [
+    "left",
+    "l",
+    "lft",
+    "leftt",
+    "lef",
+    "letf",
+    "lfet"
+  ],
+  "rightWords": [
+    "right",
+    "r",
+    "rigth",
+    "rght",
+    "rite",
+    "righ",
+    "rihgt",
+    "riht"
+  ],
+  "topWords": [
+    "top",
+    "up",
+    "overhead",
+    "high",
+    "tp",
+    "topp",
+    "tpo",
+    "head"
+  ],
+  "backWords": [
+    "back",
+    "backward",
+    "backwards",
+    "bak",
+    "bck",
+    "bakc",
+    "away"
+  ],
+  "stanceDodgeMax": 3,
+  "resolvePower": 1000.0,
+  "resolveRatio": 3.0,
+  "resolveRangeH": 10.0,
+  "resolveDrain": 0.03,
+  "resolveRegen": 0.05,
+  "resolveBreak": 0.5,
+  "resolveDriftSpeed": 0.9,
+  "resolveKeepH": 6.0,
+  "resolveMaxSeconds": 15.0,
+  "resolveBraveSeconds": 10.0,
+  "stareSeconds": 3.0,
+  "resolveAweHalfLife": 10.0,
+  "resolveListen": true,
+  "resolveFall": 0.04,
+  "resolveRise": 0.06,
+  "resolveFloor": 0.55,
+  "resolveFlareLikes": 30.0,
+  "resolveFlareDrop": 0.2,
+  "resolveFlareFloor": 0.15,
+  "listenMin": 0.3,
+  "listenMaxRefusals": 2,
+  "tapCharge": true,
+  "chargePauseSeconds": 1.5,
+  "chargeMaxSeconds": 6.0,
+  "chargeCooldownSeconds": 3.0,
+  "chargeReleaseSeconds": 3.0,
+  "chargeFearFrom": 7000.0,
+  "chargeFearFull": 10000.0,
+  "chargeSafeFloor": 0.55,
+  "chargeDrain": 0.03,
+  "chargeFloor": 0.35,
+  "multiHitPowerGrowth": 0.12,
+  "multiHitPowerMax": 0.5,
+  "multiHit": true,
+  "multiHitShare": 1.0,
+  "lootRunSpeed": 1.8,
+  "lootDesire": 0.6,
+  "deathHealDrop": 0.1,
+  "blockPowerLoss": 0.1,
+  "perfectBlockPowerLoss": 0.5,
+  "parryPowerLoss": 1.0,
+  "hitPowerSpend": 0.25,
+  "dodgeTicks": 6,
+  "weaponMultMin": 0.6,
+  "weaponMultMax": 1.25,
+  "weaponMultCurve": 7.0,
+  "riposteChance": 0.5,
+  "cancelToDefendChance": 0.85,
+  "footworkSpeed": 0.05,
+  "dodgeChance": 0.45,
+  "sideStepShare": 0.35,
+  "guardBreakCounterChance": 0.4,
+  "reactionMinTicks": 2,
+  "reactionMaxTicks": 5,
+  "configVersion": 22,
+  "headMultiplier": 1.35,
+  "torsoMultiplier": 1.0,
+  "legsMultiplier": 0.75,
+  "armsMultiplier": 0.8,
+  "headCritMultiplier": 1.5,
+  "spacingMargin": 0.3,
+  "stepInTicks": 6,
+  "stepInSpeed": 2.2,
+  "backStepSpeed": 1.5,
+  "neutralMinTicks": 18,
+  "neutralMaxTicks": 40,
+  "lifestealShare": 0.1,
+  "fighterNameScale": 0.49,
+  "seatsPerBlock": 3,
+  "testLikesPerSecond": 15,
+  "cardFights": 5,
+  "cardEvent": true,
+  "cardWaitSeconds": 20,
+  "rivalMention": 1.0,
+  "rivalReply": 2.0,
+  "rivalChallenge": 10.0,
+  "rivalHalfMinutes": 10.0,
+  "rivalRestMinutes": 20.0,
+  "rivalPull": 3.0,
+  "cardRivalFights": 3,
+  "challengeWords": [
+    "1v1",
+    "one v one",
+    "one on one",
+    "fight me",
+    "fight you",
+    "lets fight",
+    "wanna fight",
+    "want to fight",
+    "scared to fight",
+    "box me",
+    "square up",
+    "run it",
+    "rematch",
+    "duel",
+    "me v you",
+    "you v me",
+    "me v @",
+    "@ v me",
+    "come at me",
+    "catch these hands",
+    "catch hands",
+    "these hands",
+    "throw hands",
+    "want smoke",
+    "the smoke",
+    "smoke you",
+    "beat you",
+    "beat your",
+    "destroy you",
+    "cook you",
+    "end you",
+    "kill you",
+    "take you on",
+    "youre next",
+    "meet me in the arena",
+    "get in the ring"
+  ],
+  "poolShown": 30,
+  "waitWorthLikes": 500,
+  "placeKeptMinutes": 5.0,
+  "tvScreenInset": 0.125,
+  "spacingDebug": false,
+  "neutralSideStepChance": 0.05,
+  "leapChance": 0.4,
+  "leapRange": 0.9,
+  "leapHeight": 0.45,
+  "leapCritMultiplier": 1.5,
+  "weaponBlockDamage": 0.3,
+  "shieldBlockDamage": 0.1,
+  "cameraFollow": true,
+  "cameraAutoZoom": true,
+  "cameraMinFov": 15.0,
+  "cameraMaxFov": 70.0,
+  "stadiumCamera": true,
+  "stadiumChatSeconds": 4.0,
+  "stadiumGiftSeconds": 5.0,
+  "stadiumTelescopeFov": 4.0,
+  "stadiumLensFov": 12.0,
+  "stadiumHoldSeconds": 6.0,
+  "stadiumCutSeconds": 9.0,
+  "stadiumChatCutSeconds": 3.0,
+  "stadiumActionSeconds": 8.0,
+  "stadiumLowHealth": 0.3,
+  "stadiumHighPower": 1000.0,
+  "stadiumFocusPull": true,
+  "stadiumSplit": true,
+  "stadiumSplitMaxSeconds": 60.0,
+  "stadiumSplitRvbSeconds": 8.0,
+  "stadiumSplitRvbMax": 150,
+  "stadiumChatSplit": false,
+  "stadiumChatSplitSeconds": 5.0,
+  "stadiumProtect": true,
+  "stadiumDebug": false,
+  "auraFlare": 1.0,
+  "shatter": true,
+  "shatterRegrowTicks": 40,
+  "impactFrames": true,
+  "impactDamage": 1000.0,
+  "impactParticles": 1.0,
+  "impactShake": 1.0,
+  "impactSlowMotion": 4.0,
+  "impactSlowMotionMs": 700,
+  "fling": true,
+  "smashDamage": 15.0,
+  "smashStaggerTicks": 30,
+  "galaxyFling": 1.0,
+  "rocketFling": 0.55,
+  "punchFling": 0.8,
+  "impactFling": 0.8,
+  "ragdollKnockouts": true,
+  "knockbackPerDamage": 0.03,
+  "knockbackMax": 0.6,
+  "knockbackStrength": 0.4,
+  "showSwingPath": true,
+  "weapons": [
+    {
+      "match": "halberd",
+      "arm": 0.3,
+      "blade": 1.05,
+      "edge": 0.04,
+      "thrust": true,
+      "damageMultiplier": 1.25,
+      "extraWindup": 4
+    },
+    {
+      "match": "spear",
+      "arm": 0.3,
+      "blade": 0.95,
+      "edge": 0.03,
+      "thrust": true,
+      "damageMultiplier": 1.1,
+      "extraWindup": 2
+    },
+    {
+      "match": "axe",
+      "arm": 0.3,
+      "blade": 0.5,
+      "edge": 0.04,
+      "thrust": false,
+      "damageMultiplier": 1.15,
+      "extraWindup": 2
+    },
+    {
+      "match": "sword",
+      "arm": 0.3,
+      "blade": 0.55,
+      "edge": 0.03,
+      "thrust": false,
+      "damageMultiplier": 1.0,
+      "extraWindup": 0
+    },
+    {
+      "match": "stick",
+      "arm": 0.3,
+      "blade": 0.45,
+      "edge": 0.03,
+      "thrust": false,
+      "damageMultiplier": 1.0,
+      "extraWindup": 0
+    },
+    {
+      "match": "",
+      "arm": 0.3,
+      "blade": 0.5,
+      "edge": 0.03,
+      "thrust": false,
+      "damageMultiplier": 1.0,
+      "extraWindup": 0
+    }
+  ],
+  "betterCombatTrails": true,
+  "betterCombatAnimations": {
+    "one_handed.LEFT": "bettercombat:one_handed_slash_horizontal_right",
+    "one_handed.RIGHT": "bettercombat:one_handed_slash_horizontal_left",
+    "one_handed.TOP": "bettercombat:one_handed_slam",
+    "one_handed.TOP.thrust": "bettercombat:one_handed_stab",
+    "two_handed.LEFT": "bettercombat:two_handed_slash_horizontal_right",
+    "two_handed.RIGHT": "bettercombat:two_handed_slash_horizontal_left",
+    "two_handed.TOP": "bettercombat:two_handed_slam",
+    "two_handed.TOP.thrust": "bettercombat:two_handed_stab_right"
+  },
+  "slashScale": 0.5625,
+  "slashHeight": 0.62,
+  "slashForward": 0.35,
+  "slashRollLeft": 0.0,
+  "slashRollRight": 180.0,
+  "slashRollTop": 90.0,
+  "particleScale": 0.15,
+  "spellScale": 0.4,
+  "lightningScale": 0.4,
+  "spellPieceScale": 0.12,
+  "audienceOpacity": 0.25,
+  "audienceNameOpacity": 0.25,
+  "wholeBodyLean": false,
+  "bodyMotion": true,
+  "bodyTwist": 1.0,
+  "bodyLean": 1.0,
+  "bodyShift": 1.0,
+  "swordGuard": true,
+  "nameTagScale": 0.7,
+  "bcReachScale": 0.55,
+  "chatBubbles": true,
+  "voices": true,
+  "voiceReach": 10.0,
+  "comboContinueChance": 0.8,
+  "comboGapTicks": 1,
+  "clashChance": 0.15,
+  "clashStunTicks": 4,
+  "fullTestViewers": 100,
+  "fullTestMinutes": 10,
+  "fullTestChatsPerSecond": 1.5,
+  "testCrowdChatSeconds": 10.0,
+  "testCrowdMinutes": 30,
+  "floatingTestToArena": true,
+  "chatBubbleSeconds": 5.0,
+  "jumpCombat": true,
+  "jumpHeight": 0.6,
+  "jumpAttackSeconds": 2.0,
+  "jumpAttackDamage": 1.3,
+  "jumpOverChance": 0.35,
+  "jumpMissTicks": 10,
+  "emoteDropSeconds": 0.6,
+  "emoteFadeSeconds": 0.3,
+  "chatBubbleMaxChars": 120,
+  "chatBubbleWidth": 110,
+  "revealOnLook": true,
+  "healthBars": true,
+  "healthBarOpacity": 0.75,
+  "healthBarScale": 0.35,
+  "healthBarOffset": 0.38,
+  "nameTagLift": 0.27,
+  "heartScale": 0.75,
+  "fireworkScale": 0.28,
+  "momentSlowMotion": 8.0,
+  "momentSlowMotionMs": 650,
+  "momentCooldownTicks": 100,
+  "critPower": 25.0,
+  "quickRecoverChance": 0.35,
+  "parryTimingChance": 0.6,
+  "readPerReach": 0.25,
+  "healMaxPerGift": 0.0,
+  "introSeconds": 4,
+  "matchSeconds": 120,
+  "resultsSeconds": 6,
+  "intermissionSeconds": 30,
+  "winnerScreenSeconds": 10,
+  "restMatches": 0,
+  "chatWorthLikes": 100,
+  "shareWorthLikes": 300,
+  "allVsOneMax": 40,
+  "kingWaveSeconds": 30,
+  "kingMaxFoes": 40,
+  "kingEvery": 0,
+  "modeOdds": {
+    "mode_5v5": 17.0,
+    "mode_4v4": 17.0,
+    "mode_3v3": 18.0,
+    "ffa_15": 0.5,
+    "mode_2v2": 20.0,
+    "mode_1v2": 20.0,
+    "ffa_5": 1.0,
+    "mode_all": 4.0,
+    "king": 1.5,
+    "ffa_gates": 1.0
+  },
+  "ffaShortMinutes": 5.0,
+  "ffaLongMinutes": 15.0,
+  "ffaBackSeconds": 8,
+  "ffaGateSeconds": 30,
+  "ffaGatesMaxMinutes": 15,
+  "ffaMaxFighters": 30,
+  "ffaMaxItems": 150,
+  "onlyOneVsOne": true,
+  "cardMode": "",
+  "trimToLiveViewers": true,
+  "liveViewerSlack": 1,
+  "keepActiveMinutes": 3.0,
+  "otherQuietMinutes": 60.0,
+  "otherChatLikes": 15,
+  "otherChatSeconds": 5.0,
+  "dropOnLeave": true,
+  "crowdMoods": true,
+  "crowdFrontRow": 12,
+  "crowdHeatHalfMinutes": 4.0,
+  "crowdMaxHeat": 12.0,
+  "crowdLurkMinutes": 4.0,
+  "crowdDriftSeconds": 100.0,
+  "crowdFriendHalfMinutes": 20.0,
+  "crowdStepSeconds": 4.0,
+  "crowdMovesPerStep": 4,
+  "crowdMoveMinGain": 2.5,
+  "crowdMoveCooldownSeconds": 40.0,
+  "crowdDebug": false,
+  "crowdTalkWeight": 0.6,
+  "crowdGapWeight": 0.6,
+  "crowdGroups": true,
+  "crowdFrom": 0,
+  "crowdBattles": false,
+  "crowdMost": 10000,
+  "crowdGroupSize": 96,
+  "crowdStepsToFront": 3,
+  "crowdWalkers": 40,
+  "versusRealSeats": 40,
+  "crowdHomePull": 4.0,
+  "crowdSeatsPerViewer": 2.5,
+  "crowdLeastSeats": 400,
+  "crowdWater": 1.0,
+  "crowdSpray": 0.0,
+  "crowdClumps": true,
+  "crowdStepTalk": 3.0,
+  "crowdStepBackMinutes": 6.0,
+  "crowdPlaceBlocks": 0.4,
+  "crowdFlatFrom": 0.0,
+  "crowdFlatPixels": 9.0,
+  "standWalkersMax": 24,
+  "standBoxersMax": 24,
+  "crowdActsMax": 600,
+  "standWalkSpeed": 0.12,
+  "knockoutSlowMotion": 6.0,
+  "knockoutSlowMotionMs": 1500,
+  "roseWords": [
+    "rose",
+    "rosa",
+    "bouquet",
+    "flower",
+    "tulip",
+    "sunflower",
+    "lily"
+  ],
+  "giveCommands": [
+    "give",
+    "!drop"
+  ],
+  "giveAllWords": [
+    "all",
+    "everything",
+    "stuff"
+  ],
+  "giveArenaWords": [
+    "arena",
+    "middle",
+    "center"
+  ],
+  "galaxyWords": [
+    "galaxy"
+  ],
+  "galaxyFloorSeconds": 120.0,
+  "galaxyStrengthLevel": 3,
+  "galaxySpeedLevel": 3,
+  "galaxyDamagePerLevel": 0.3,
+  "galaxySpeedPerLevel": 0.2,
+  "healthPerRose": 6.0,
+  "unknownGiftDiamonds": 5,
+  "maxRepeatsPerGift": 20,
+  "magic": true,
+  "bookGift": "",
+  "bookItem": "irons_spellbooks:gold_spell_book",
+  "scrollFromCoins": 99,
+  "scrollGifts": [
+    "scroll",
+    "magic feather",
+    "courage potion",
+    "perfume",
+    "mushroom"
+  ],
+  "scrollDamageMin": 12.0,
+  "scrollDamageMax": 40.0,
+  "bookDamageMin": 6.0,
+  "bookDamageMax": 16.0,
+  "scrollCastSeconds": 1.5,
+  "bookCastSeconds": 8.0,
+  "magicDamageScale": 2.0,
+  "magicTouch": 0.05,
+  "magicGroundTouch": 0.25,
+  "magicWindupTicks": 6,
+  "magicDodgeChance": 0.15,
+  "magicDodgePerLevel": 0.05,
+  "magicDodgeCalled": 0.35,
+  "magicDodgeMost": 0.9,
+  "magicDodgeTicks": 7,
+  "wardPerLevel": 1.5,
+  "wardBackSeconds": 12.0,
+  "wardPush": 1.0,
+  "wardPushCost": 2.0,
+  "magicBlockPerLevel": 0.1,
+  "magicParryPerLevel": 0.03,
+  "magicParryReturn": 0.5,
+  "enchantedStick": 64,
+  "enchantedGearMagic": 2,
+  "bookCoinsPerLevel": 100,
+  "bookChance": 0.0,
+  "rvbBookChance": 0.0,
+  "booksOnFloor": 3,
+  "godWand": false,
+  "godDollars": [
+    10.0,
+    50.0,
+    100.0
+  ],
+  "godCoinsPerDollar": 70.0,
+  "godComboSeconds": 8.0,
+  "godDamage": [
+    80.0,
+    200.0,
+    500.0
+  ],
+  "godSize": 0.2,
+  "godSeeThrough": 0.6,
+  "godSpellScale": 0.0,
+  "godBounces": 2,
+  "godCraters": true,
+  "godStrain": true,
+  "godOutsideShot": true,
+  "godShield": true,
+  "shieldMarks": true,
+  "shieldBlend": true,
+  "shieldMarkSize": 1.0,
+  "shieldMarkSeconds": 7.0,
+  "shieldMarkVague": 1.0,
+  "shieldMarkFrom": 0.15,
+  "crackLines": true,
+  "crackSpells": true,
+  "crackSize": 1.0,
+  "crackSeconds": 20.0,
+  "crackMost": 40,
+  "powerTerrain": true,
+  "powerCracksFrom": 100.0,
+  "powerBlocksPerSecond": 12.0,
+  "magicSpells": [
+    "acupuncture",
+    "blood_slash",
+    "wither_skull",
+    "devour",
+    "eldritch_blast",
+    "sculk_tentacles",
+    "magic_arrow",
+    "magic_missile",
+    "arrow_volley",
+    "chain_creeper",
+    "lob_creeper",
+    "fang_strike",
+    "fang_swirl",
+    "firecracker",
+    "firebolt",
+    "flaming_strike",
+    "raise_hell",
+    "scorch",
+    "divine_smite",
+    "guiding_bolt",
+    "sunbeam",
+    "icicle",
+    "ray_of_frost",
+    "chain_lightning",
+    "lightning_bolt",
+    "lightning_lance",
+    "shockwave",
+    "thunderstorm",
+    "earthquake",
+    "poison_arrow",
+    "poison_splash",
+    "firefly_swarm"
+  ],
+  "armorMaxCut": 0.65,
+  "smallGiftArmorCoins": 5,
+  "boostFirstCoin": 1.0,
+  "boostPerCoin": 0.01,
+  "boostMost": 0.0,
+  "giftPowers": [
+    {
+      "word": "lightning",
+      "name": "LIGHTNING",
+      "kind": "smite",
+      "damage": 3.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "flame heart",
+      "name": "FLAMES",
+      "kind": "burn",
+      "damage": 4.0,
+      "seconds": 3.0
+    },
+    {
+      "word": "rocket",
+      "name": "a ROCKET",
+      "kind": "rocket",
+      "damage": 6.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "wave firework",
+      "name": "a ROCKET",
+      "kind": "rocket",
+      "damage": 6.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "banana",
+      "name": "a BANANA PEEL",
+      "kind": "slip",
+      "damage": 5.0,
+      "seconds": 1.2
+    },
+    {
+      "word": "gold boxing",
+      "name": "a GOLDEN PUNCH",
+      "kind": "punch",
+      "damage": 9.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "mushroom",
+      "name": "POISON",
+      "kind": "burn",
+      "damage": 12.0,
+      "seconds": 5.0
+    },
+    {
+      "word": "traffic cone",
+      "name": "a TRAFFIC CONE",
+      "kind": "slip",
+      "damage": 10.0,
+      "seconds": 1.0
+    },
+    {
+      "word": "energy",
+      "name": "an ENERGY BLAST",
+      "kind": "smite",
+      "damage": 12.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "power chip",
+      "name": "a POWER SURGE",
+      "kind": "smite",
+      "damage": 20.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "wooden rod",
+      "name": "a BEATING",
+      "kind": "punch",
+      "damage": 20.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "bell",
+      "name": "a BELL TO THE HEAD",
+      "kind": "slip",
+      "damage": 30.0,
+      "seconds": 2.0
+    },
+    {
+      "word": "boxing gloves",
+      "name": "a KNOCKOUT PUNCH",
+      "kind": "punch",
+      "damage": 35.0,
+      "seconds": 0.0
+    },
+    {
+      "word": "corgi",
+      "name": "a CORGI ATTACK",
+      "kind": "barrage",
+      "damage": 35.0,
+      "seconds": 2.5
+    },
+    {
+      "word": "gem gun",
+      "name": "the GEM GUN",
+      "kind": "barrage",
+      "damage": 45.0,
+      "seconds": 3.0
+    },
+    {
+      "word": "money gun",
+      "name": "the MONEY GUN",
+      "kind": "barrage",
+      "damage": 45.0,
+      "seconds": 3.0
+    },
+    {
+      "word": "fireworks",
+      "name": "a FIREWORK BARRAGE",
+      "kind": "barrage",
+      "damage": 50.0,
+      "seconds": 3.0
+    },
+    {
+      "word": "dragon",
+      "name": "DRAGON FIRE",
+      "kind": "burn",
+      "damage": 80.0,
+      "seconds": 6.0
+    },
+    {
+      "word": "phoenix",
+      "name": "PHOENIX FIRE",
+      "kind": "burn",
+      "damage": 80.0,
+      "seconds": 6.0
+    }
+  ],
+  "rvbRoundSeconds": 300,
+  "rvbScoreToWin": 0,
+  "rvbBreakSeconds": 90.0,
+  "rvbWaveSeconds": 90.0,
+  "rvbLeaveSeconds": 15.0,
+  "rvbDrops": true,
+  "rvbMaxItems": 300,
+  "rvbGrabBlocks": 18.0,
+  "rvbGrabSeconds": 60.0,
+  "nameFadeFar": 0.2,
+  "nameFadeAbove": 0.1,
+  "nameFadeBlocks": 24.0,
+  "nameFadeDegrees": 30.0,
+  "rvbLootDesire": 0.18,
+  "rvbRealSoldiers": 200,
+  "rvbRealSeats": 20,
+  "rvbSquadSoldiers": 0,
+  "rvbSquadSize": 18,
+  "rvbSquadKnockoutSeconds": 5.0,
+  "rvbFigureNear": 14.0,
+  "rvbFiguresNear": 60,
+  "rvbTeamSize": 50,
+  "rvbViewChunks": 8,
+  "viewChunks": 5,
+  "stadiumFar": true,
+  "tvSaver": true,
+  "tvSaverOff": "clouds",
+  "rvbRunSpeed": 0.12,
+  "rvbGalaxyBothGates": false,
+  "rvbRedBlocks": [
+    "red_concrete",
+    "red_concrete_powder",
+    "red_glazed_terracotta",
+    "red_mushroom_block",
+    "red_nether_bricks",
+    "red_terracotta",
+    "red_wool",
+    "redstone_block",
+    "nether_gold_ore",
+    "nether_quartz_ore"
+  ],
+  "rvbBlueBlocks": [
+    "blue_concrete",
+    "blue_concrete_powder",
+    "blue_glazed_terracotta",
+    "blue_ice",
+    "blue_wool",
+    "ice",
+    "packed_ice",
+    "lapis_block",
+    "light_blue_concrete",
+    "light_blue_concrete_powder",
+    "light_blue_glazed_terracotta",
+    "light_blue_wool"
+  ],
+  "rvbOwnColorBlocks": true,
+  "rvbFollowSeconds": 15.0,
+  "rvbOrderSeconds": 4.0,
+  "rvbDanceSeconds": 8.0,
+  "rvbFocusRadius": 1.4,
+  "rvbFocusDistance": 12.0,
+  "rvbFocusDegrees": 8.0,
+  "rvbMentionSeconds": 25.0,
+  "rvbImpactEverySeconds": 20,
+  "rvbBiomeWords": [
+    "universe"
+  ],
+  "rvbBiomeCoins": 34999,
+  "rvbBiomes": [
+    "plains",
+    "desert",
+    "snow",
+    "cherry",
+    "badlands",
+    "warped"
+  ],
+  "rvbBiomeSeconds": 6.0,
+  "rvbBiomeFling": 0.8,
+  "versusGrow": 4,
+  "extractionFighters": 100,
+  "extractionSeated": 150,
+  "extractionDropAll": false,
+  "extractionKeepPower": false,
+  "extractionLootSeconds": 20.0,
+  "extractionLootMost": 40,
+  "extractionFightBack": 2.0,
+  "extractionHealSeconds": 180,
+  "extractionFlagLoot": 0.6,
+  "flags": true,
+  "flagZone": 7.0,
+  "flagWalkSpeed": 0.75,
+  "flagRunSpeed": 1.3,
+  "flagFightBack": 2.0,
+  "flagMarch": 1.5,
+  "flagNameSize": 5.5,
+  "dropPartyEvery": 500000,
+  "dropPartyCarryOver": false,
+  "dropPartyItems": 100,
+  "dropPartyItemsPerHour": 25.0,
+  "dropPartyFewestItems": 40,
+  "dropPartyMostItems": 200,
+  "dropPartyCountdown": 60,
+  "dropPartySeconds": 180,
+  "dropPartyFallShare": 0.6,
+  "dropPartyWaveSeconds": 6.0,
+  "dropPartySpread": 5.0,
+  "dropPartyArmor": 0.4,
+  "dropPartyShields": 0.12,
+  "dropPartyBooks": 0.08,
+  "dropPartyMostSticks": 5,
+  "dropPartyTopTier": "iron",
+  "dropPartyGoBack": true,
+  "dropPartyResumeMinutes": 60,
+  "tiers": [
+    {
+      "minDiamonds": 1,
+      "name": "Spark",
+      "shout": "",
+      "effects": [
+        {
+          "type": "strength",
+          "amount": 6.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 5,
+      "name": "Tough Skin",
+      "shout": "gets a piece of ARMOR!",
+      "effects": [
+        {
+          "type": "strength",
+          "amount": 10.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 10,
+      "name": "Fired Up",
+      "shout": "gets a BETTER WEAPON or ARMOR!",
+      "effects": [
+        {
+          "type": "strength",
+          "amount": 20.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "weapon_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 20,
+      "name": "Zap",
+      "shout": "gears up and ZAPS their foe!",
+      "effects": [
+        {
+          "type": "strength",
+          "amount": 25.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "weapon_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "smite",
+          "amount": 6.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 50,
+      "name": "Iron Guard",
+      "shout": "gears up with ARMOR and a SHIELD!",
+      "effects": [
+        {
+          "type": "armor_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "shield",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "guard_buff",
+          "amount": 0.35,
+          "seconds": 20.0
+        },
+        {
+          "type": "heal",
+          "amount": 10.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 99,
+      "name": "Storm Caller",
+      "shout": "calls a STORM!",
+      "effects": [
+        {
+          "type": "strength",
+          "amount": 40.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "shield",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "guard_buff",
+          "amount": 0.35,
+          "seconds": 20.0
+        },
+        {
+          "type": "smite",
+          "amount": 15.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "lightning",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 1.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 199,
+      "name": "Berserker",
+      "shout": "goes BERSERK!",
+      "effects": [
+        {
+          "type": "weapon_up",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "unblockable",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "damage_buff",
+          "amount": 1.5,
+          "seconds": 20.0
+        },
+        {
+          "type": "smite",
+          "amount": 20.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 3.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 500,
+      "name": "Meteor",
+      "shout": "drops a METEOR!",
+      "effects": [
+        {
+          "type": "weapon_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "unblockable",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "damage_buff",
+          "amount": 1.5,
+          "seconds": 25.0
+        },
+        {
+          "type": "rocket",
+          "amount": 35.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 5.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 1000,
+      "name": "Thunder Strike",
+      "shout": "calls down THUNDER!",
+      "effects": [
+        {
+          "type": "weapon_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "shield",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "lightning",
+          "amount": 3.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "smite",
+          "amount": 50.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "heal",
+          "amount": 25.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 8.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "title",
+          "amount": 1.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 5000,
+      "name": "God of the Arena",
+      "shout": "BECOMES A GOD OF THE ARENA!!!",
+      "effects": [
+        {
+          "type": "weapon_up",
+          "amount": 99.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 99.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "shield",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "title",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "slowmo",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "lightning",
+          "amount": 3.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "giant",
+          "amount": 1.8,
+          "seconds": 30.0
+        },
+        {
+          "type": "heal",
+          "amount": 999.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "max_health",
+          "amount": 50.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "smite_all",
+          "amount": 90.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "unblockable",
+          "amount": 2.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "damage_buff",
+          "amount": 2.0,
+          "seconds": 30.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 30.0,
+          "seconds": 0.0
+        }
+      ]
+    },
+    {
+      "minDiamonds": 20000,
+      "name": "WIPEOUT",
+      "shout": "WIPES OUT THE OTHER SIDE!!!",
+      "effects": [
+        {
+          "type": "weapon_up",
+          "amount": 99.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "armor_up",
+          "amount": 99.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "shield",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "title",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "slowmo",
+          "amount": 1.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "lightning",
+          "amount": 5.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "giant",
+          "amount": 2.0,
+          "seconds": 60.0
+        },
+        {
+          "type": "heal",
+          "amount": 999.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "max_health",
+          "amount": 200.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "smite_all",
+          "amount": 500.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "unblockable",
+          "amount": 3.0,
+          "seconds": 0.0
+        },
+        {
+          "type": "damage_buff",
+          "amount": 2.5,
+          "seconds": 60.0
+        },
+        {
+          "type": "fireworks",
+          "amount": 60.0,
+          "seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "center": [
+    23,
+    74,
+    -8
+  ],
+  "radius": 8,
+  "gateBars": [
+    [
+      10,
+      74,
+      -409
+    ],
+    [
+      10,
+      74,
+      -408
+    ],
+    [
+      10,
+      74,
+      -407
+    ],
+    [
+      36,
+      74,
+      -409
+    ],
+    [
+      36,
+      74,
+      -408
+    ],
+    [
+      36,
+      74,
+      -407
+    ],
+    [
+      10,
+      75,
+      -408
+    ],
+    [
+      10,
+      75,
+      -407
+    ],
+    [
+      36,
+      75,
+      -409
+    ],
+    [
+      36,
+      75,
+      -408
+    ],
+    [
+      10,
+      76,
+      -408
+    ],
+    [
+      36,
+      76,
+      -408
+    ]
+  ],
+  "gateBlock": "minecraft:waxed_oxidized_copper_grate",
+  "rvbCenter": [
+    423,
+    74,
+    -8
+  ],
+  "rvbArenaBuilt": 6,
+  "versusCenter": [
+    23,
+    74,
+    -408
+  ],
+  "versusNew": true,
+  "versusBuilt": 4,
+  "versusFirst": false,
+  "extractionCenter": [
+    823,
+    74,
+    -8
+  ],
+  "extractionArenaBuilt": 1,
+  "controlRoom": 1,
+  "rvbControlRoom": 1,
+  "extractionControlRoom": 1,
+  "stationVersion": 1,
+  "testButtons": {
+    "8,46,-16": "cracks",
+    "9,46,-16": "add5",
+    "14,44,-16": "god_spells",
+    "10,44,-16": "emote_combo",
+    "14,46,-16": "orders",
+    "15,46,-16": "flags",
+    "13,46,-16": "tap_both",
+    "9,44,-16": "heavy_light",
+    "11,46,-16": "fulltest",
+    "12,46,-16": "universe",
+    "10,46,-16": "emotes",
+    "13,44,-16": "gift_blue_big",
+    "15,44,-16": "drop_party",
+    "12,44,-16": "galaxy",
+    "18,46,-16": "king",
+    "19,46,-16": "mode_2v2",
+    "18,44,-16": "ffa_gates",
+    "20,46,-16": "mode_1v2",
+    "17,46,-16": "mode_random",
+    "22,44,-16": "extraction",
+    "22,46,-16": "mode_1v1",
+    "20,44,-16": "mode_4v4",
+    "17,44,-16": "ffa_15",
+    "16,44,-16": "ffa_5",
+    "19,44,-16": "mode_3v3",
+    "21,44,-16": "mode_5v5",
+    "21,46,-16": "mode_all",
+    "16,46,-16": "rvb",
+    "34,46,-16": "room",
+    "36,46,-16": "end",
+    "35,44,-16": "impact",
+    "34,44,-16": "stadium",
+    "37,46,-16": "reset",
+    "37,44,-16": "restart",
+    "36,44,-16": "protect",
+    "35,46,-16": "next"
+  },
+  "modeButtonsPlaced": [
+    "mode_random",
+    "king",
+    "mode_2v2",
+    "mode_1v2",
+    "mode_all",
+    "mode_1v1",
+    "ffa_5",
+    "ffa_15",
+    "ffa_gates",
+    "mode_3v3",
+    "mode_4v4",
+    "mode_5v5",
+    "rvb",
+    "extraction"
+  ],
+  "roomButtonsPlaced": [
+    "god_spells@0",
+    "god_spells@1",
+    "restart@0",
+    "extraction@0",
+    "restart@1",
+    "extraction@1",
+    "cracks@0",
+    "flags@0",
+    "drop_party@0",
+    "cracks@1",
+    "flags@1",
+    "drop_party@1",
+    "cracks@2",
+    "god_spells@2",
+    "restart@2",
+    "flags@2",
+    "drop_party@2",
+    "cracks@3",
+    "god_spells@3",
+    "restart@3",
+    "flags@3",
+    "drop_party@3"
+  ],
+  "stadiumButtonPlaced": true,
+  "impactButtonPlaced": true,
+  "versusTripods": true,
+  "rvbBannersHung": [],
+  "extractionBannersHung": []
+}

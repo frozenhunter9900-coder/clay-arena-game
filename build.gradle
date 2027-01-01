@@ -1,0 +1,114 @@
+import java.security.MessageDigest
+
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets { stubs { java.srcDir 'stubs' } } // only signatures, for the build: see stubs/README.md
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+    addModdingDependenciesTo(sourceSets.stubs)
+    runs {
+        server {
+            server()
+            programArgument '--nogui'
+            gameDirectory = project.file('run/server')
+        }
+        client {
+            client()
+            gameDirectory = project.file('run/client')
+        }
+    }
+    mods { "${mod_id}" { sourceSet(sourceSets.main) } }
+}
+
+// ---- other people's mods: downloaded from their own pages, checked, never passed on (mods.tsv) ----
+def modsDir = file('mods')
+def modList = file('mods.tsv').readLines().findAll { it && !it.startsWith('#') }.collect { def c = it.split('\t'); [use: c[0], name: c[1], sha1: c[2], url: c[3], page: c[4]] }
+def sha1 = { File f -> MessageDigest.getInstance('SHA-1').digest(f.bytes).encodeHex().toString() }
+
+tasks.register('fetchMods') {
+    description = 'Downloads the mods in mods.tsv into mods/ and checks them.'
+    outputs.upToDateWhen { modList.every { new File(modsDir, it.name).exists() } }
+    outputs.files(modList.collect { new File(modsDir, it.name) })
+    doLast {
+        modsDir.mkdirs()
+        def bad = []
+        modList.each { m ->
+            def f = new File(modsDir, m.name)
+            if (f.exists() && sha1(f) == m.sha1) return
+            println "downloading ${m.name}"
+            try {
+                def part = new File(modsDir, m.name + '.part')
+                new URI(m.url).toURL().withInputStream { i -> part.withOutputStream { o -> o << i } }
+                if (sha1(part) != m.sha1) throw new IOException('the file is not the expected one')
+                if (f.exists()) f.delete()
+                part.renameTo(f)
+            } catch (IOException e) { bad << "${m.name}: ${e.message}. Get exactly this file from ${m.page} and put it into mods/" }
+        }
+        if (bad) throw new GradleException(bad.join('\n'))
+    }
+}
+
+dependencies {
+    // every one of these is optional when the game runs, the code checks for each (only Tiny Soldiers is always needed, and that one is used by reflection)
+    compileOnly files(modList.findAll { it.use.contains('c') }.collect { new File(modsDir, it.name) }) { builtBy 'fetchMods' }
+    compileOnly sourceSets.stubs.output
+}
+
+// ---- the test games: their own folders and ports, never the real arena's 4570 ----
+tasks.register('prepareTest') {
+    description = 'Fills run/server and run/client. Existing worlds and settings stay as they are.'
+    dependsOn 'fetchMods'
+    doLast {
+        ['server': 's', 'client': 'sk'].each { side, uses ->
+            project.sync { spec ->
+                spec.from(modList.findAll { m -> uses.toList().any { m.use.contains(it) } }.collect { new File(modsDir, it.name) })
+                if (file('own-mods').exists()) spec.from 'own-mods' // mods of your own, never part of this folder
+                spec.into "run/$side/mods"
+            }
+            def cfg = file("run/$side/config/clayarena.json")
+            if (!cfg.exists()) {
+                cfg.parentFile.mkdirs()
+                cfg.text = file('test-server/config/clayarena.json').text.replace('"port": 4580', '"port": ' + (side == 'server' ? 4580 : 4581))
+            }
+            project.copy { spec -> spec.from('test-server/config') { it.exclude 'clayarena.json' }; spec.into "run/$side/config" }
+        }
+        def world = file('test-server/world') // the ready-made test map; a world that is there already is left alone
+        if (world.exists()) ['run/server/world', 'run/client/saves/ClayArena'].each { to ->
+            if (!file(to).exists()) project.copy { spec -> spec.from world; spec.into to }
+        }
+        def p = file('run/server/server.properties')
+        if (!p.exists()) p.bytes = file('test-server/server.properties').bytes
+    }
+}
+afterEvaluate {
+    ['runServer', 'runClient'].each { tasks.named(it) { dependsOn 'prepareTest' } }
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) { expand replaceProperties }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

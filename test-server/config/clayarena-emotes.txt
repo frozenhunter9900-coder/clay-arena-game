@@ -1,0 +1,85 @@
+# EMOTES AS COMMANDS. Save this file and it counts within a few seconds. No restart needed.
+#
+# One line for each emote:      emote = command
+# A whole combo on one emote:   emote = command, command, command
+#
+# The emote is an emoji, or the name of a Twitch / BetterTTV emote exactly as it is typed in chat,
+# or a TikTok emote's number. When somebody sends a TikTok emote that is not in here, the game log
+# says which number it has ("emote tiktok:123 is not assigned").
+#
+# A message counts only if there is nothing in it but emotes from this list, so normal chat with an
+# emoji in it stays normal chat. Several in a row play in order, 5 at most.
+# The commands are the chat commands.
+# Lines that start with # are not read.
+
+# fighting: first the move, then its sides, as many as you like: 👊👈👈👉 = attack left, left, right
+👊 = !attack
+💥 = !attack heavy
+🪶 = !attack light
+🛡️ = !block
+💨 = !dodge
+
+# the sides, for the move before them (attack and block: left, right, up; dodge: left, right, back). Without a move they attack.
+👈 = left
+👉 = right
+👆 = up
+🔙 = back
+
+# move and side in one
+🤛 = !attack left
+🤜 = !attack right
+✊ = !attack top
+
+🦘 = !jump
+🫳 = !grab
+💰 = !grab
+🧘 = !hold
+⚔️ = !fight
+
+# moving
+🏃 = !run
+🥷 = !hide
+👣 = !follow
+📍 = !come
+🪑 = !sit
+
+# in the stands
+🚶 = !walk
+👏 = !clap
+🙌 = !cheer
+🧍 = !stand
+
+# in and out. These, the team and the gift only count when nothing else is in the message.
+🚪 = !join
+🚁 = !extract
+🛌 = !afk
+🛋️ = !sitout
+
+# team
+🔄 = !switch
+🔄🔴 = !switch red
+🔄🔵 = !switch blue
+
+# giving gear away needs a word after the emote: "🎁 item" drops one thing, "🎁 all" everything. The emote alone does nothing.
+🎁 = !give
+
+# showing off
+👋 = !wave
+🍞 = !bread
+💃 = !dance
+🕺 = !dance
+🪩 = !dance disco
+🤖 = !dance robot
+🌪️ = !dance twist
+🦵 = !dance kicks
+🎸 = !dance rock
+🌀 = !dance spin
+🌙 = !dance moonwalk
+🍜 = !dance noodle
+🎊 = !dance party
+🤸 = !dance flip
+
+# BetterTTV
+SourPls = !dance
+catJAM = !dance
+monkaS = !dodge back
