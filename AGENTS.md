@@ -2,7 +2,9 @@
 
 The Clay Arena is a finished, live Minecraft mod (Minecraft 1.21.1, NeoForge 21.1.265, Java 21) for a TikTok stream. Your person wants to add to it, possibly a whole game mode. The result is merged into the real game, so it has to fit the real code.
 
-## Read first, completely
+## What to read, when a step needs it
+
+For the shop hall, `CLAUDE.md` and `shop-hall/JOB.txt` come first. Start with them.
 
 1. `docs/GAME.md`: what the game is. You can't work it out from the code alone.
 2. `docs/RULES.md`: what must never happen.
@@ -32,9 +34,9 @@ There are no unit tests. `build` shows that it compiles, `smoke` that the modes 
 - Work on a branch `mode/<name>`.
 - **Put your code in new classes of your own.** In existing files add only short hooks, one line where you can, each with the comment `// mode: <name>`. That is what lets the next version merge without redoing your work.
 - Don't rename, move, reformat, tidy or "improve" existing code, and don't touch its line ends. Every line you change without need can become a conflict.
-- Don't upgrade Gradle, NeoForge or any mod, and add no new library or mod without asking.
+- Don't upgrade Gradle, NeoForge or any mod, and add no new library or mod.
 - Don't guess what a method does. The comments say why things are as they are, and most odd-looking lines are there because something broke on stream.
-- When the game's rules leave something open, ask your person. When the code does, look for how Red vs. Blue and Extraction solve it.
+- When the game's rules leave something open, take the simplest reading, write it in `hand-in/QUESTIONS.txt` and go on. When the code does, look for how Red vs. Blue and Extraction solve it.
 - Say what you tested and what you didn't. "It compiles" is not a test.
 
 ## Before you say it works
